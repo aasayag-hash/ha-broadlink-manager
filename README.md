@@ -1,3 +1,6 @@
+> **⚠ Este repositorio se mudó a [aasayag-hash/ha-addons](https://github.com/aasayag-hash/ha-addons)** y ya no se actualiza.
+> En Home Assistant agregá ese repositorio en lugar de este.
+
 <p align="center">
   <img src="logo.png" alt="Broadlink Manager" width="250">
 </p>
